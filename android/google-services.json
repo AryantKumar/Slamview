@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228985651819",
+    "project_id": "slamvie",
+    "storage_bucket": "slamvie.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228985651819:android:1c445dd4e5eaec5bd8a72e",
+        "android_client_info": {
+          "package_name": "com.example.slamview"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWmlow0rdGA-VcEnCMYAK1tjZK7dThnYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
