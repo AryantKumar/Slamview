@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Firebase-Realtime_DB-FFCA28?logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/Material_3-Design-6200EE" alt="Material 3" />
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Windows%20%7C%20macOS%20%7C%20Linux-green" alt="Platforms" />
-  <img src="https://img.shields.io/badge/License-Private-red" alt="License" />
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
 </p>
 
 ---
@@ -42,6 +42,7 @@
 - [Contributing](#-contributing)
 - [Roadmap](#-roadmap)
 - [License](#-license)
+- [Contact](#-contact)
 
 ---
 
@@ -471,7 +472,16 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 
 ## 📄 License
 
-This project is **private** and not published to [pub.dev](https://pub.dev). All rights reserved.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+You are free to use, modify, and distribute this project. Contributions are welcome!
+
+---
+
+## 📬 Contact
+
+- **GitHub:** [@AryantKumar](https://github.com/AryantKumar)
+- **Repository:** [github.com/AryantKumar/Slamview](https://github.com/AryantKumar/Slamview)
 
 ---
 
